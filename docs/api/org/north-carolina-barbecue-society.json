@@ -23,7 +23,7 @@
   "what": "A non-profit founded in 2006 in Winston-Salem by Jim Early, a lawyer and cook, to promote North Carolina's barbecue culture and, in its own words, to secure the state's place as the Barbecue Capital of the World. Its lasting work is the Historic Barbecue Trail: a route of about two dozen restaurants, some 700 miles end to end, admitted only if the meat cooks on grates over pits with wood or charcoal, the owners make their own sauce, the pits have run fifteen consecutive years, and no town has more than two. Early wrote the guidebook, The Best Tar Heel Barbecue: Manteo to Murphy, and the society ran two-day cooking boot camps three times a year.",
   "story": "Jim Early had a law office in Winston-Salem and a self-published guide to every barbecue place from Manteo to Murphy when he founded the society in 2006; he closed the law office in September 2017 to run it full time. Searching the state's hundred counties for pits still cooking pork slowly over wood coals, he found fewer than thirty, and the Trail is that list under its rules — Wilber's in Goldsboro, the Skylight Inn in Ayden, B's in Greenville, Allen & Son near Chapel Hill, Stamey's in Greensboro, Short Sugar's in Reidsville, the Bar-B-Q Center in Lexington and Red Bridges in Shelby among them. Wikipedia's article counts twenty-five establishments in twenty-one locales; WRAL in 2021 counted twenty. The boot camps ran at Tanglewood Park in May, Sugar Mountain in July and Castle Hayne in September, teaching whole hog, butts, ribs, chicken, brisket and Early's pimento cheese; CNN put the school on a 2012 list of ten cooking schools worldwide, the only one in the United States. The society's motto, in its less formal version, was to cook and eat barbecue as often as possible, preferably among friends, and to promote the state as the Cradle of 'Cue. It took no side in the east-west argument but recorded it: the 2006 bills that would have made Lexington's festival official, and their failure. Early died on June 21, 2021, at 82, after a stroke. In March 2024 John Tanner's barbecue blog reported that the society 'appears to have withered considerably' since, with Ben Thompson keeping its Facebook page as a forum, and that a separate group of pitmasters, Chuck Hursey among them, had started a North Carolina Barbecue Hall of Fame. Neither ncbbqsociety.com nor ncbbqsociety.org resolved when this project checked on September 15, 2026.",
   "how": "Membership is by dues, and the sponsors are mostly barbecue restaurants. The Trail is followed by car with the map or Early's book; a stop earns its place by its pit, its sauce and its years, not its fame. The boot camps were two-day schools open to anyone who paid.",
-  "today": "Status unknown as of September 2026: the founder is dead, both web addresses are down, and the Facebook page carries on as a forum. The Trail's list is reprinted by Our State and others."
+  "today": "Status unknown as of September 2026: the founder is dead, both web addresses were down, and the Facebook page carries on as a forum. On 13 December 2026 the .com address opened a Vietnamese football streaming site. The Trail's list is reprinted by Our State and others."
  },
  "kin": [
   {
@@ -149,7 +149,7 @@
    },
    "text.today": {
     "tier": "field",
-    "note": "DNS lookups for ncbbqsociety.com and ncbbqsociety.org failed on 2026-09-15; status from Tanner (2024)"
+    "note": "DNS lookups for ncbbqsociety.com and ncbbqsociety.org failed on 2026-09-15; status from Tanner (2024); on 2026-12-13 ncbbqsociety.com redirected to a Vietnamese football streaming site"
    }
   }
  },
@@ -332,7 +332,7 @@
    "id": "s:ncbs",
    "kind": "org",
    "title": "North Carolina Barbecue Society — Historic Barbecue Trail",
-   "url": "https://www.ncbbqsociety.com/"
+   "url": "https://web.archive.org/web/20220813021314/http://ncbbqsociety.com/"
   }
  ],
  "tiers": {
@@ -351,7 +351,7 @@
   },
   "text.today": {
    "tier": "field",
-   "note": "DNS lookups for ncbbqsociety.com and ncbbqsociety.org failed on 2026-09-15; status from Tanner (2024)"
+   "note": "DNS lookups for ncbbqsociety.com and ncbbqsociety.org failed on 2026-09-15; status from Tanner (2024); on 2026-12-13 ncbbqsociety.com redirected to a Vietnamese football streaming site"
   }
  },
  "primary_image": null,
